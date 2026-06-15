@@ -1,4 +1,3 @@
 #EXTM3U
-#PLAYLIST:RTB
-#EXTINF:-1 group-title="Sports",RTBGo
-https://d1211whpimeups.cloudfront.net/smil:rtbgo/chunklist_b4096000_slENG.m3u8
+#EXTINF:-1,RTB GoLive
+https://d1211whpimeups.cloudfront.net/smil:rtbgo/chunklist_b4096000_slENG.m3u8?id=2
